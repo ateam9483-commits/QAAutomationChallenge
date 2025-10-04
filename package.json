@@ -1,0 +1,22 @@
+{
+  "name": "playwright-orangehrm",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "playwright test",
+    "test:chrome": "playwright test --project='Google Chrome'",
+    "test:edge": "playwright test --project='Microsoft Edge'",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "clean:reports": "rm -rf test-results playwright-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.35.0",
+    "@types/dotenv": "^6.1.1",
+    "allure-playwright": "^3.4.1",
+    "dotenv": "^16.6.1",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "winston": "^3.18.3"
+  }
+}
